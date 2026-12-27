@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Presentation Notes: cue cards that follow your talk</title>
+  <meta name="description" content="Write short notes and talk in your own words. Your iPhone ticks off each point, shows the next one and keeps the time.">
+  <meta property="og:title" content="Presentation Notes: cue cards that follow your talk">
+  <meta property="og:description" content="Write short notes and talk in your own words. Your iPhone ticks off each point, shows the next one and keeps the time.">
+  <meta name="theme-color" content="#ffd74f">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="card-top">
+    <div class="wrap bar">
+      <a class="brand" href="./">Presentation Notes</a>
+      <nav><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+    </div>
+    <div class="wrap"><h1>Your points tick off as you speak</h1></div>
+    <div class="redline"></div>
+    <div class="wrap hero">
+      <div>
+        <p class="lede">Write one short line for each thing you want to say. Then talk in your own words. Presentation Notes hears which point you are making, ticks it off and shows you the next one, with the time you have left.</p>
+        <!-- When the app is live: replace this paragraph with
+             <p><a class="store" href="https://apps.apple.com/app/idAPP_ID">Get it on the App Store</a></p> -->
+        <p><strong>Coming soon to the App Store.</strong></p>
+        <p class="small">For iPhone with iOS 26 or later. Ticking off by voice depends on the language. If the app can’t follow yours, everything else still works.</p>
+      </div>
+      <div class="stage" role="img" aria-label="Example: the speaker says that everything is now on one page. The app ticks off “What we built” and shows “Three stores tried it” as the next point.">
+        <div class="clock"><span class="time" id="time">7:20</span><span class="pace">On time</span></div>
+        <div class="track"><i id="track"></i></div>
+        <div class="now"><span><svg viewBox="0 0 110 100" aria-hidden="true"><path class="pen" d="M10 58 Q29 72 41 92 Q63 50 100 12"/></svg></span><span id="now">What we built</span></div>
+        <div class="next"><div class="head"><span>Next</span><span id="number">3 of 6</span></div><div class="big" id="next">Three stores tried it</div></div>
+        <div class="said" id="said">“… so now it’s all on one page, and it takes two minutes.”</div>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="wrap">
+      <h2>From first note to last word</h2>
+      <div class="cards">
+        <div class="cue sky"><h3>Always know what comes next</h3><p>One card at a time, in text large enough to read at a glance. Skip a point, and the cards move on with you. If a tick is missed, tap the card.</p></div>
+        <div class="cue rose"><h3>Finish on time</h3><p>The clock counts down and changes color when time is running out. You also see if you are ahead or behind.</p></div>
+        <div class="cue mint"><h3>Forget nothing next time</h3><p>After each run you see what you left out and how long it took. Go again until it feels right.</p></div>
+        <div class="cue lilac"><h3>Write points, not a script</h3><p>Start from a template for a pitch, a wedding speech, a lecture or a job interview, from an empty card or from a text file.</p></div>
+      </div>
+    </section>
+    <section class="dark">
+      <div class="wrap">
+        <h2>Your words stay on your iPhone</h2>
+        <ul class="facts">
+          <li><svg viewBox="0 0 110 100" aria-hidden="true"><path class="pen" d="M10 58 Q29 72 41 92 Q63 50 100 12"/></svg><span>Your speech is turned into text on the iPhone.</span></li>
+          <li><svg viewBox="0 0 110 100" aria-hidden="true"><path class="pen" d="M10 58 Q29 72 41 92 Q63 50 100 12"/></svg><span>The sound is never saved.</span></li>
+          <li><svg viewBox="0 0 110 100" aria-hidden="true"><path class="pen" d="M10 58 Q29 72 41 92 Q63 50 100 12"/></svg><span>No account, no ads, no tracking.</span></li>
+        </ul>
+        <p><a href="privacy.html">Read the privacy policy</a></p>
+      </div>
+    </section>
+    <section class="wrap narrow">
+      <h2>Pay once, or not at all</h2>
+      <p>Notes, timer and ticking off by hand are free, with no limit. Voice is free in your first 3 talks. After that, one payment unlocks voice and your rehearsal history for good. There is no subscription.</p>
+    </section>
+    <section class="wrap narrow">
+      <h2>Questions</h2>
+      <div style="margin-top:24px">
+        <details><summary>Do I have to say a point the way I wrote it?</summary><p>No. The app works out what you are talking about, so say it the way it comes to you.</p></details>
+        <details><summary>Is it a teleprompter?</summary><p>No. A teleprompter shows every word. Presentation Notes shows one point at a time, so you talk to people instead of reading to them.</p></details>
+        <details><summary>Do I need Apple Intelligence?</summary><p>No. If your iPhone has it, it helps the app understand you.</p></details>
+        <details><summary>Do I need internet?</summary><p>Only the first time you use voice in a language. Your iPhone then downloads what it needs from Apple. Try it once before your talk.</p></details>
+        <details><summary>Something isn’t working</summary><p>See the <a href="support.html">support page</a>.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© 2026 Magnus Ramm</span>
+      <nav><a href="./">Home</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+    </div>
+  </footer>
+  <script>
+    // The demo goes through a short talk. It stands still for people who prefer less motion.
+    (() => {
+      const steps = [
+        ["Why customers leave", "What we built", 2, "9:05", 12, "“Last year people waited nine days for an answer. Many of them just gave up.”"],
+        ["What we built", "Three stores tried it", 3, "7:20", 30, "“… so now it’s all on one page, and it takes two minutes.”"],
+        ["Three stores tried it", "What it costs", 4, "5:40", 46, "“We put it in three shops for a month to see what would happen.”"],
+        ["What it costs", "Questions we expect", 5, "4:10", 60, "“You’re wondering about the price. Here it is.”"]
+      ];
+      if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      const $ = id => document.getElementById(id);
+      let at = 1;
+      setInterval(() => {
+        if (document.hidden) return;
+        at = (at + 1) % steps.length;
+        const [now, next, number, time, share, said] = steps[at];
+        $("said").textContent = said;
+        // The words come first, the tick a moment later, as in the app.
+        setTimeout(() => {
+          $("now").textContent = now; $("next").textContent = next; $("number").textContent = number + " of 6";
+          $("time").textContent = time; $("track").style.width = share + "%";
+        }, 1400);
+      }, 5200);
+    })();
+  </script>
+</body>
+</html>
